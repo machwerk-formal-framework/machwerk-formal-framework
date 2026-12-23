@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title description">
+  <title id="title">MACHWERK research instruments</title>
+  <desc id="description">Comparison cycles, non-injective observation maps and quantum-model discrimination: three linked examples of relational mathematical analysis.</desc>
+  <rect x="1" y="1" width="958" height="248" rx="14" fill="#13243a" stroke="#30455b" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="26" y="28" fill="#9adbd1" font-size="12" font-weight="700" letter-spacing="2">MACHWERK  /  RESEARCH INSTRUMENTS</text>
+    <path d="M320 45V226 M640 45V226" stroke="#38516a"/>
+    <g fill="#f3f5f7" font-size="17" font-weight="600">
+      <text x="26" y="59">01 · Relational closure</text>
+      <text x="346" y="59">02 · Observation fibres</text>
+      <text x="666" y="59">03 · Model discrimination</text>
+    </g>
+    <g stroke="#6bc8bc" stroke-width="2.5" fill="none">
+      <path d="M160 89 L73 179 L247 179 Z"/>
+      <path d="M380 97 L540 126 M380 157 L540 126"/>
+      <path d="M380 197 L540 197"/>
+    </g>
+    <g font-size="12" fill="#dbe9f4" text-anchor="middle">
+      <text x="100" y="128">X₁₂</text><text x="220" y="128">X₁₃</text><text x="160" y="170">X₂₃</text>
+      <text x="160" y="222">X₁₂ X₂₃ = X₁₃</text>
+      <text x="477" y="222">Distinct states, same observation</text>
+    </g>
+    <g fill="#203a53" stroke="#9adbd1" stroke-width="2">
+      <circle cx="160" cy="89" r="13"/><circle cx="73" cy="179" r="13"/><circle cx="247" cy="179" r="13"/>
+      <circle cx="380" cy="97" r="13"/><circle cx="380" cy="157" r="13"/><circle cx="380" cy="197" r="13"/>
+      <circle cx="540" cy="126" r="15"/><circle cx="540" cy="197" r="15"/>
+    </g>
+    <g fill="#f3f5f7" font-size="11" text-anchor="middle" dominant-baseline="central">
+      <text x="160" y="89">1</text><text x="73" y="179">2</text><text x="247" y="179">3</text>
+      <text x="380" y="97">a</text><text x="380" y="157">b</text><text x="380" y="197">c</text>
+      <text x="540" y="126">y₁</text><text x="540" y="197">y₂</text>
+    </g>
+    <g font-size="11" fill="#dbe9f4">
+      <text x="666" y="79">Two-gate error · idealized models</text>
+      <rect x="666" y="91" width="181" height="24" rx="3" fill="#67c6bc"/>
+      <rect x="666" y="150" width="90.5" height="24" rx="3" fill="#e7ad77"/>
+      <text x="855" y="107">75%</text>
+      <text x="764" y="166">37.5%</text>
+      <text x="666" y="132">Coherent</text>
+      <text x="666" y="191">Independent stochastic</text>
+      <text x="666" y="222" font-size="12">Both: 25% at one gate</text>
+    </g>
+  </g>
+</svg>
