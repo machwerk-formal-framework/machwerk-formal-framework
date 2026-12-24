@@ -8,7 +8,9 @@ MACHWERK develops an axiomatic relational framework for investigating these ques
 
 ### Read the definitive second edition
 
-[**MACHWERK — Second, mathematically revised edition**](https://doi.org/10.5281/zenodo.25557750) · Open-access monograph · 450 pages · German
+[**MACHWERK — Second, expanded edition**](https://doi.org/10.5281/zenodo.25557750) · Open-access monograph · 450 pages · German
+
+**Hardcover (second expanded edition):** 458 pages · ISBN 979-8-1563-2007-3 · [Amazon](https://www.amazon.de/dp/B0HXLKZNP7)
 
 The second edition refines the TRD and Schwarz boundary definitions, develops model comparison and identifiability examples, and includes a reproducible application to published quantum-gate error estimates.
 
