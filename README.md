@@ -23,8 +23,6 @@ The second edition refines the TRD and Schwarz boundary definitions, develops mo
 | [Relational Python](https://github.com/machwerk-formal-framework/machwerk-relational-python) | Installable MIT-licensed toolkit for comparison graphs, typed boundaries, finite model identifiability and measurement design. Python API, CLI and executable examples. |
 | [Newton Lab](https://github.com/machwerk-formal-framework/machwerk-relational-lab-newton) | Classical Newtonian models as a reference domain for testing relational representations and their limits. |
 
-![MACHWERK wordmark framed by four abstract grey arcs, a visual motif for the Schwarz boundaries](research-map.svg)
-
 ## Three mathematical instruments
 
 - **TRD (Three-Reaction Dynamics):** at least three distinct comparison relations form a closed comparison cycle. Larger graphs allow coupled cycles and global consistency checks.
